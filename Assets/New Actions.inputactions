@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "name": "New Actions",
+    "maps": [
+        {
+            "name": "Serebrennikov",
+            "id": "c006979c-4fd3-405c-a397-3dbe23db9eac",
+            "actions": [
+                {
+                    "name": "Click",
+                    "type": "Button",
+                    "id": "efee75bf-cd59-4e55-8070-f473dd829b23",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "67b75b34-7b7c-4c06-928c-490433e2b4d6",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Click",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
